@@ -16,12 +16,12 @@ jobs:
         include:
           - os: ubuntu-latest
             compiler: gcc
-            cc: gcc-13
-            cxx: g++-13
+            cc: gcc-14
+            cxx: g++-14
           - os: ubuntu-latest
             compiler: clang
-            cc: clang-21
-            cxx: clang++-21
+            cc: clang-18
+            cxx: clang++-18
           - os: macos-latest
             compiler: appleclang
             cc: clang
