@@ -1,6 +1,3 @@
-# Prerequisites
-*.d
-
 # Compiled Object files
 *.slo
 *.lo
@@ -37,5 +34,47 @@
 *.out
 *.app
 
-# debug information files
+# Debug information files
 *.dwo
+*.d
+
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# CMake generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# CUDA artifacts
+*.ptx
+*.cubin
+*.fatbin
+*.gpu
+*.i
+*.ii
+
+# Coverage
+*.gcno
+*.gcda
+*.gcov
+lcov.info
+coverage/
+
+# Image outputs
+*.ppm
+*.png
