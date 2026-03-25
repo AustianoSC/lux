@@ -2,5 +2,9 @@
     "clangd.arguments": [
         "--compile-commands-dir=${workspaceFolder}"
     ],
-    "C_Cpp.default.cppStandard": "c++23"
+    "C_Cpp.default.cppStandard": "c++23",
+    "terminal.integrated.env.linux": {
+        "CC": "gcc-14",
+        "CXX": "g++-14"
+    }
 }
