@@ -9,7 +9,7 @@ A progressive raytracer built in modern C++23, following the [Ray Tracing in One
 ### Prerequisites
 
 - CMake 3.24+
-- C++23 compatible compiler (GCC 15+, Clang 21+, MSVC 2022+)
+- C++23 compatible compiler (GCC 14+, Clang 18+, MSVC 2022+)
 
 ### Quick Start
 
